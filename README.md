@@ -10,7 +10,7 @@ Live at **[skrsh.dev](https://skrsh.dev)**.
 | Layer | Choice |
 |---|---|
 | Framework | [Next.js 14](https://nextjs.org/) (App Router) |
-| Language | TypeScript |g
+| Language | TypeScript |
 | Styling | Tailwind CSS v3 |
 | Animations | [Framer Motion](https://www.framer.com/motion/) |
 | Icons | [Lucide React](https://lucide.dev/) |
@@ -20,14 +20,11 @@ Live at **[skrsh.dev](https://skrsh.dev)**.
 
 ## Features
 
-- **Welcome screen** click-to-enter gate with background music; scrolling is locked until entry
-- **Background music** auto-plays on entry with an in-app mute toggle in the navbar
-- **Pixel-reveal animation**  mosaic tile animation that clears to reveal the hero section
-- **YouTube embed integration** music pauses when a YouTube video plays, resumes on pause/end
-- **Touch-first card hover states** on mobile/touchscreen devices, cards auto-activate as they scroll into view using `IntersectionObserver`, with exclusive single-card activation per section
-- **Animated GIF OG embed**  the link preview image is an animated GIF (works on Discord; first frame shown elsewhere)
-- **Dark mode**  forced dark theme with glassmorphism card styling
-- **Sections** About, Experience (scrollable carousel), Projects, Papers, Hobbies, Awards, Contact
+- **Background music** starts on load when the browser allows it. Use the navbar control to start or mute it.
+- **Valorant montages** share an embedded player on About. The music pauses during playback and resumes when the montage pauses or ends.
+- **Career map** draws each segment the first time it comes into view on Experience.
+- **Project notes and research** live on Work and Writing, with links to source code and papers.
+- **Link previews** use an animated GIF.
 
 ---
 
@@ -36,13 +33,17 @@ Live at **[skrsh.dev](https://skrsh.dev)**.
 ```
 app/
   layout.tsx      # Root layout, metadata, OG tags
-  page.tsx        # All page sections and components (single-page)
+  page.tsx        # Homepage
+  about/          # Personal interests, music, and montages
+  experience/     # Career map and academic highlights
+  work/           # Projects and benchmarks
+  writing/        # Research papers
+  components/     # Navigation, media, and project components
   globals.css     # Global styles
 public/
   music/          # Background audio file
   photos/         # Project, hobby, and background images
   papers/         # PDF papers
-  resume/         # Résumé PDF
   og.gif          # Animated Open Graph embed image
 ```
 
