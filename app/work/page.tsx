@@ -11,7 +11,7 @@ export default function Page() {
     <article className="wrap index-page">
       <header className="index-heading">
         <h1>Work</h1>
-        <p>Projects in infrastructure, recommendations, and the games I play.</p>
+        <p>Varying projects in concepts I enjoy.</p>
       </header>
       <article className="featured" id="aim-trainer">
         <div className="featured-media media-frame media-zoom">
