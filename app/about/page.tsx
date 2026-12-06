@@ -32,7 +32,7 @@ export default function Page() {
           <p>I’m a classically trained pianist (California Certificate of Merit, Level 10) and an aspiring singer.</p>
         </div>
         <div className="about-song">
-          <p>Here’s the song playing on the website that I like!</p>
+          <p>Here’s the song playing on the website!</p>
           <a href="https://www.youtube.com/watch?v=BmcFbSbcKms" target="_blank" rel="noreferrer">Starfall · Intentions (Slowed + Reverb)</a>
           <MusicToggle inline />
         </div>
