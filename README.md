@@ -20,7 +20,7 @@ Live at **[skrsh.dev](https://skrsh.dev)**.
 
 ## Features
 
-- **Background music** starts on load when the browser allows it. Use the navbar control to start or mute it.
+- **Background music** starts on load when allowed, or on the first click if autoplay is blocked. The navbar remembers your mute choice.
 - **Valorant montages** share an embedded player on About. The music pauses during playback and resumes when the montage pauses or ends.
 - **Career map** draws each segment the first time it comes into view on Experience.
 - **Project notes and research** live on Work and Writing, with links to source code and papers.

@@ -30,7 +30,7 @@ export const experience = [
     org: "Software Engineer",
     period: "March 2026 - Present",
     location: "San Francisco, CA",
-    summary: "I work on the UX and infrastructure behind Plaid’s Developer Dashboard.",
+    summary: "UX and Infrastructure for Plaid’s Developer Dashboard.",
   },
   {
     title: "Apple",
@@ -38,7 +38,7 @@ export const experience = [
     org: "Software Engineering Intern",
     period: "June - September 2025",
     location: "Cupertino, CA",
-    summary: "I developed a send-to-device workflow and Swift App so teams could preview Apple Media Services upsell sheets on connected devices.",
+    summary: "UX and Infrastructure for Apple Media Services",
   },
   {
     title: "Capgemini",
@@ -46,7 +46,7 @@ export const experience = [
     org: "Software Engineering Intern",
     period: "May - August 2024",
     location: "Houston, TX",
-    summary: "I built a RAG testing app that generates tests for code repositories and APIs.",
+    summary: "Automated Testing with GenAI",
   },
   {
     title: "Geopogo",
@@ -54,7 +54,7 @@ export const experience = [
     org: "Software Engineering Intern",
     period: "June - September 2023",
     location: "Berkeley, CA",
-    summary: "I engineered Unity simulations that let users place proposed buildings in real locations in augmented reality.",
+    summary: "Unity Augmented Reality Simulations",
   },
   {
     title: "Hack4Impact",
@@ -62,7 +62,7 @@ export const experience = [
     org: "Software Developer",
     period: "September 2022 — June 2025",
     location: "San Luis Obispo, CA",
-    summary: "I created many web solutions for nonprofits, from a donation tracker to a management platform for streamlined document upload.",
+    summary: "Web Solutions for Nonprofits",
   },
 ];
 

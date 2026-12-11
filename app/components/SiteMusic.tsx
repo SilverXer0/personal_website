@@ -51,11 +51,24 @@ export function SiteMusic({ children }: { children: ReactNode }) {
     } catch {
       // Playback still works when storing a preference is unavailable.
     }
+
+    function retryOnClick(event: MouseEvent) {
+      if (statusRef.current !== "blocked" || videos.current.size || !event.isTrusted || event.button !== 0) return;
+      // The music buttons handle playback themselves.
+      if (event.target instanceof Element && event.target.closest(".music-toggle")) return;
+
+      document.removeEventListener("click", retryOnClick, true);
+      updateStatus("enabled");
+      syncPlayback();
+    }
+
     syncPlayback();
+    document.addEventListener("click", retryOnClick, true);
     document.addEventListener("visibilitychange", syncPlayback);
     return () => {
       ++latestAttempt.current;
       audio.pause();
+      document.removeEventListener("click", retryOnClick, true);
       document.removeEventListener("visibilitychange", syncPlayback);
     };
   }, [syncPlayback, updateStatus]);

@@ -14,7 +14,7 @@ export default function Page() {
       <section className="academic-highlights" id="awards" aria-labelledby="academic-title">
         <div>
           <h2 id="academic-title">Academic highlights</h2>
-          <p>I earned by Bachelors of Science in Computer Science at Cal Poly SLO.</p>
+          <p>I earned my Bachelors of Science in Computer Science at Cal Poly SLO.</p>
         </div>
         <ul className="award-list">
           {awards.map((award) => (

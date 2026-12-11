@@ -10,7 +10,7 @@ export default function Home() {
       <section className="wrap home-opening" aria-labelledby="intro-title">
         <div className="home-intro">
           <h1 id="intro-title">Sharan <em>Krishna</em></h1>
-          <p>I’m a software engineer on Plaid’s <a href={plaidDashboard} target="_blank" rel="noreferrer">Developer Dashboard</a>. This portfolio is where you can learn more about me!</p>
+          <p>I’m a software engineer working on Plaid’s <a href={plaidDashboard} target="_blank" rel="noreferrer">Developer Dashboard</a>. This portfolio is where you can learn more about me!</p>
           <div className="home-actions">
             <Link href="/work" className="home-primary">See my work</Link>
           </div>
